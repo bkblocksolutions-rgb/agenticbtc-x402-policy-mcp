@@ -1,0 +1,27 @@
+{
+  "name": "agenticbtc-x402-policy-mcp",
+  "version": "0.1.0",
+  "description": "Minimal no-funds MCP server for x402 challenge inspection and buyer-policy decisions",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "agenticbtc-x402-policy-mcp": "src/server.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.mjs"
+  }
+}
