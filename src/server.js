@@ -41,7 +41,7 @@ function toolResult(status, data) {
   };
 }
 
-const challengeSchema = z.record(z.any()).describe("Raw x402 v2 challenge JSON");
+const challengeSchema = z.record(z.string(), z.any()).describe("Raw x402 v2 challenge JSON");
 
 const server = new McpServer({
   name: "agenticbtc-x402-policy-no-funds",
